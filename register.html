@@ -1,0 +1,47 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!-- register.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Esfam University Election</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Esfam University Election</div>
+        <nav>
+            <a href="/">Home</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="register">
+            <h1>Student Registration</h1>
+            <form action="/submit_registration" method="POST">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="matric_no">Matriculation Number</label>
+                <input type="text" id="matric_no" name="matric_no" required>
+
+                <label for="department">Department</label>
+                <input type="text" id="department" name="department" required>
+
+                <label for="level">Level</label>
+                <input type="text" id="level" name="level" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+
+                <button type="submit" class="button">Register</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 General Nuel Computer Science Department, Esfam University</p>
+    </footer>
+</body>
+</html>

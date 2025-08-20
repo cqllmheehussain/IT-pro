@@ -1,0 +1,50 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!-- vote.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote - Esfam University Election</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Esfam University Election</div>
+        <nav>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/logout">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="vote">
+            <h1>Select Your Candidates</h1>
+            <form action="/submit_vote" method="POST">
+                <div class="candidate">
+                    <h2>President</h2>
+                    <label for="president">Select Candidate:</label>
+                    <select id="president" name="president">
+                        <option value="1">John Doe</option>
+                        <option value="2">Jane Smith</option>
+                    </select>
+                </div>
+
+                <div class="candidate">
+                    <h2>Vice President</h2>
+                    <label for="vp">Select Candidate:</label>
+                    <select id="vp" name="vp">
+                        <option value="1">Alice Brown</option>
+                        <option value="2">Bob White</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="button">Submit Vote</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 General Nuel Computer Science Department, Esfam University</p>
+    </footer>
+</body>
+</html>
